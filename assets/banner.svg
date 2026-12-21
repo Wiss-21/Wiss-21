@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Wissam Ezzedine checks the numbers. Data Analyst, Machine Learning, SQL, Claude tools.">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4FACF5"/><stop offset="1" stop-color="#35729D"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.07"/></pattern>
+  </defs>
+  <rect width="1200" height="300" rx="14" fill="#14171C"/>
+  <rect width="1200" height="300" rx="14" fill="url(#dots)"/>
+  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#bar)"/>
+  <text x="56" y="108" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#E7E9EE">Wissam Ezzedine</text>
+  <text x="56" y="172" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#8A93A3">checks the numbers.</text>
+  <text x="58" y="214" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#4FACF5">Data Analyst  ·  Machine Learning  ·  SQL  ·  Claude tools</text>
+  <text x="58" y="254" font-family="Menlo, Consolas, monospace" font-size="16" fill="#8A93A3"><tspan fill="#4FACF5">❯</tspan> every number traced to its source</text>
+  <g font-family="Menlo, Consolas, monospace" font-size="15" fill="#A9B1BF">
+    <rect x="880" y="78" width="264" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/>
+    <circle cx="906" cy="99" r="5" fill="#4FACF5"/><text x="922" y="104">MSc @ IE University</text>
+    <rect x="880" y="134" width="264" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/>
+    <circle cx="906" cy="155" r="5" fill="#4FACF5"/><text x="922" y="160">Madrid</text>
+    <rect x="880" y="190" width="264" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/>
+    <circle cx="906" cy="211" r="5" fill="#4FACF5"/><text x="922" y="216">9 Claude tools built</text>
+  </g>
+</svg>
