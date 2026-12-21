@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="44" viewBox="0 0 152 44" role="img" aria-label="PORTFOLIO">
+  <rect x="0.5" y="0.5" width="151" height="43" rx="21.5" fill="#14171C" stroke="#4FACF5" stroke-opacity="0.45"/>
+  <circle cx="22" cy="22" r="4" fill="#4FACF5"/>
+  <text x="38" y="27" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#E7E9EE">PORTFOLIO</text>
+</svg>

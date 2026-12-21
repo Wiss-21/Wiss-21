@@ -1,21 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Wissam Ezzedine checks the numbers. Data Analyst, Machine Learning, SQL, Claude tools.">
   <defs>
     <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4FACF5"/><stop offset="1" stop-color="#35729D"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.07"/></pattern>
+    <clipPath id="card"><rect width="1200" height="300" rx="14"/></clipPath>
   </defs>
-  <rect width="1200" height="300" rx="14" fill="#14171C"/>
-  <rect width="1200" height="300" rx="14" fill="url(#dots)"/>
-  <rect x="0" y="0" width="1200" height="4" rx="2" fill="url(#bar)"/>
-  <text x="56" y="108" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#E7E9EE">Wissam Ezzedine</text>
-  <text x="56" y="172" font-family="Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#8A93A3">checks the numbers.</text>
-  <text x="58" y="214" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#4FACF5">Data Analyst  ·  Machine Learning  ·  SQL  ·  Claude tools</text>
-  <text x="58" y="254" font-family="Menlo, Consolas, monospace" font-size="16" fill="#8A93A3"><tspan fill="#4FACF5">❯</tspan> every number traced to its source</text>
+  <style>
+    .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+    .d1{animation-delay:.1s}.d2{animation-delay:.45s}.d3{animation-delay:.8s}.d4{animation-delay:1.1s}
+    .pill{animation:slide .8s cubic-bezier(.2,.7,.2,1) both}
+    .p1{animation-delay:1.0s}.p2{animation-delay:1.2s}.p3{animation-delay:1.4s}
+    .dot{animation:pulse 2.4s ease-in-out infinite}
+    .cur{animation:blink 1.1s steps(1) infinite}
+    .sweep{animation:sweep 5s linear infinite}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes slide{from{opacity:0;transform:translateX(34px)}to{opacity:1;transform:translateX(0)}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    @keyframes blink{0%,49%{fill-opacity:1}50%,100%{fill-opacity:0}}
+    @keyframes sweep{from{transform:translateX(-260px)}to{transform:translateX(1200px)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="#14171C"/>
+    <rect width="1200" height="300" fill="url(#dots)"/>
+    <rect x="0" y="0" width="1200" height="4" fill="url(#bar)"/>
+    <rect class="sweep" x="0" y="0" width="260" height="4" fill="url(#shine)"/>
+  </g>
+  <text class="rise d1" x="54" y="116" font-family="Helvetica, Arial, sans-serif" font-size="90" font-weight="800" letter-spacing="-2" fill="#E7E9EE">Wissam Ezzedine</text>
+  <text class="rise d2" x="58" y="176" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="600" fill="#8A93A3">checks the numbers.</text>
+  <text class="rise d3" x="58" y="218" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#4FACF5">Data Analyst  ·  Machine Learning  ·  SQL  ·  Claude tools</text>
+  <text class="rise d4" x="58" y="258" font-family="Menlo, Consolas, monospace" font-size="16" fill="#8A93A3"><tspan fill="#4FACF5">❯</tspan> every number traced to its source <tspan class="cur" fill="#4FACF5">▌</tspan></text>
   <g font-family="Menlo, Consolas, monospace" font-size="15" fill="#A9B1BF">
-    <rect x="880" y="78" width="264" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/>
-    <circle cx="906" cy="99" r="5" fill="#4FACF5"/><text x="922" y="104">MSc @ IE University</text>
-    <rect x="880" y="134" width="264" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/>
-    <circle cx="906" cy="155" r="5" fill="#4FACF5"/><text x="922" y="160">Madrid</text>
-    <rect x="880" y="190" width="264" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/>
-    <circle cx="906" cy="211" r="5" fill="#4FACF5"/><text x="922" y="216">9 Claude tools built</text>
+    <g class="pill p1"><rect x="910" y="86" width="250" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/><circle class="dot" cx="936" cy="107" r="5" fill="#4FACF5"/><text x="952" y="112">MSc @ IE University</text></g>
+    <g class="pill p2"><rect x="910" y="142" width="250" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/><circle class="dot" cx="936" cy="163" r="5" fill="#4FACF5"/><text x="952" y="168">Madrid</text></g>
+    <g class="pill p3"><rect x="910" y="198" width="250" height="42" rx="21" fill="#1B1F26" stroke="#ffffff" stroke-opacity="0.16"/><circle class="dot" cx="936" cy="219" r="5" fill="#4FACF5"/><text x="952" y="224">9 Claude tools built</text></g>
   </g>
 </svg>

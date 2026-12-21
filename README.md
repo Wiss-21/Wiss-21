@@ -4,10 +4,10 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-14171C?style=for-the-badge&logo=netlify&logoColor=4FACF5)](https://wissam-ezzedine.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-14171C?style=for-the-badge&logo=linkedin&logoColor=4FACF5)](https://www.linkedin.com/in/wissam-ezzedine)
-[![Email](https://img.shields.io/badge/EMAIL-14171C?style=for-the-badge&logo=microsoftoutlook&logoColor=4FACF5)](mailto:wissamezzedine123@outlook.com)
-[![CV](https://img.shields.io/badge/CV-14171C?style=for-the-badge&logoColor=4FACF5)](https://github.com/Wiss-21/Wiss-21/raw/main/Wissam-Ezzedine-CV.pdf)
+<a href="https://wissam-ezzedine.netlify.app"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="44"></a>
+<a href="https://www.linkedin.com/in/wissam-ezzedine"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="44"></a>
+<a href="mailto:wissamezzedine123@outlook.com"><img src="assets/btn-email.svg" alt="Email" height="44"></a>
+<a href="https://github.com/Wiss-21/Wiss-21/raw/main/Wissam-Ezzedine-CV.pdf"><img src="assets/btn-cv.svg" alt="CV" height="44"></a>
 
 </div>
 
