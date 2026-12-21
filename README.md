@@ -58,7 +58,7 @@
 
 <p align="center"><img src="assets/hd-toolkit.svg" alt="Toolkit" width="100%"></p>
 
-<p align="center"><img src="assets/toolkit.svg" alt="Toolkit: Python, SQL, DuckDB, pandas, scikit-learn, LightGBM, SHAP, statsmodels, Streamlit, Tableau, Power BI, Jupyter, Git, MCP, Swift / Xcode, REST APIs, Excel" width="96%"></p>
+<p align="center"><img src="assets/toolkit.svg" alt="Toolkit: Python, SQL, DuckDB, pandas, scikit-learn, LightGBM, SHAP, statsmodels, Streamlit, Tableau, Power BI, Excel, Jupyter, Git, MCP, Swift / Xcode, REST APIs" width="96%"></p>
 
 <p align="center"><img src="assets/hd-background.svg" alt="Background" width="100%"></p>
 
